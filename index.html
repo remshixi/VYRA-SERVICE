@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vyra Service | Servis HP, iPhone, iPad & Laptop</title>
+<meta name="claude:search" content="Situs landing page untuk Vyra Service, tempat servis HP, iPhone, iPad, MacBook, dan laptop Windows. Pengunjung bisa cek perkiraan harga servis per model, melihat layanan, cara kerja, dan lokasi outlet, lalu konsultasi lewat WhatsApp. Tampilan terang dan gelap, mirip situs toko servis HP lokal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--surface:#fff;--ink:#141a3a;--mute:#5a6285;--line:#dde2f0;--brand:#4a4ce8;--brand-ink:#fff;--soft:#e8e9ff;--price:#b45f06;--hero:#141a3a;--hero-ink:#f2f3ff;--hero-mute:#a9afd6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1230;--surface:#171c45;--ink:#eceeff;--mute:#a3aad3;--line:#2a3063;--brand:#8082ff;--brand-ink:#0e1230;--soft:#232a62;--price:#ffb454;--hero:#0a0d26;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1230;--surface:#171c45;--ink:#eceeff;--mute:#a3aad3;--line:#2a3063;--brand:#8082ff;--brand-ink:#0e1230;--soft:#232a62;--price:#ffb454;--hero:#0a0d26;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.12;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(26px,4vw,38px);font-weight:800}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);font-weight:700;padding:13px 22px;border-radius:12px;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--hero) 94%,transparent);backdrop-filter:blur(10px);color:var(--hero-ink);padding-top:env(safe-area-inset-top,0px)}
+header .w{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;margin-right:auto}.logo img{height:34px;width:auto;display:block}
+.logo b{color:var(--brand)}
+nav{display:flex;gap:20px;font-size:14px;font-weight:500;color:var(--hero-mute)}
+nav a:hover{color:#fff}
+header .btn{padding:9px 16px;font-size:14px}
+@media(max-width:760px){nav{display:none}}
+.hero{background:var(--hero);color:var(--hero-ink);padding:56px 0 72px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(34px,6vw,58px);font-weight:800}
+.hero p.lead{color:var(--hero-mute);font-size:18px;max-width:46ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn{background:#6c6eff;color:#fff}
+.hero .btn.ghost{background:transparent}
+.checker{background:var(--surface);color:var(--ink);border-radius:20px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.checker h2{font-size:21px}
+.checker small{color:var(--mute);display:block;margin:4px 0 14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tab{border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:7px 13px;border-radius:99px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.checker input{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+ul.res{list-style:none;margin:12px 0 0;padding:0;max-height:248px;overflow:auto}
+ul.res li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 4px;border-top:1px solid var(--line);font-size:15px}
+ul.res b{display:block;color:var(--price);font-size:14px}
+ul.res a{color:var(--brand);font-weight:700;font-size:14px}
+.note{font-size:12px;color:var(--mute);margin:10px 0 0}
+.stat{background:var(--soft);padding:34px 0;border-bottom:1px solid var(--line)}.stat .w{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:6px 18px;text-align:center}.stat strong{font-size:clamp(36px,7vw,60px);font-weight:800;letter-spacing:-.03em;color:var(--brand);line-height:1}.stat span{font-size:18px;font-weight:500}
+section{padding:72px 0}
+.trust{background:var(--surface);padding:28px 0;border-bottom:1px solid var(--line)}
+.trust .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.trust div{font-size:14px;color:var(--mute)}
+.trust strong{display:block;color:var(--ink);font-size:16px}
+.sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:30px}
+.grp{font-size:20px;font-weight:800;margin:34px 0 0;padding-left:12px;border-left:4px solid var(--brand);line-height:1.2}.grp+.sv{margin-top:14px}
+.sv a{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:block}
+.sv a:hover{border-color:var(--brand)}
+.sv h3{font-size:19px;margin-bottom:6px}
+.sv p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.sv span{color:var(--price);font-weight:700;font-size:14px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.brands span{background:var(--soft);padding:8px 16px;border-radius:99px;font-weight:700;font-size:14px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px;padding:0;list-style:none}
+.steps li{counter-increment:s;border-left:3px solid var(--brand);padding-left:16px}
+.steps li::before{content:counter(s);font-weight:800;font-size:30px;color:var(--brand);display:block;line-height:1}
+.steps h3{font-size:18px;margin:6px 0 4px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:30px}
+.out article{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.out h3{font-size:18px}
+.out p{color:var(--mute);margin:6px 0 14px;font-size:15px}
+.out a{color:var(--brand);font-weight:700;margin-right:14px;font-size:14px}
+.final{background:var(--hero);color:var(--hero-ink);text-align:center}
+.final p{color:var(--hero-mute);margin:12px auto 24px;max-width:46ch}
+.final .btn{background:#6c6eff;color:#fff}
+footer{background:var(--hero);color:var(--hero-mute);padding:26px 0 32px;font-size:14px;border-top:1px solid #ffffff22}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.3);border-radius:99px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#top" aria-label="Vyra Service"><img id="hlogo" src="data:image/png;base64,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" alt="" height="34"><span>Vyra Service</span></a>
+  <nav aria-label="Menu utama"><a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#cara-kerja">Cara kerja</a><a href="#ulasan">Ulasan</a><a href="#lokasi">Lokasi</a></nav>
+  <a class="btn" href="#" data-wa="Halo Vyra Service, saya mau konsultasi servis HP saya.">Konsultasi</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+  <div>
+    <h1>Servis HP, iPhone, iPad &amp; laptop, dikerjakan yang ahli.</h1>
+    <p class="lead">HP, iPhone, iPad, MacBook, sampai laptop Windows. Layar, baterai, konektor charge, hingga servis mesin. Harga disetujui dulu, bergaransi, dikerjakan teknisi berpengalaman.</p>
+    <div class="cta">
+      <a class="btn" href="#" data-wa="Halo Vyra Service, saya mau konsultasi servis HP saya.">Konsultasi via WhatsApp</a>
+      <a class="btn ghost" href="#harga">Lihat perkiraan harga</a>
+    </div>
+  </div>
+  <div class="checker" id="harga">
+    <h2>Berapa biaya servis perangkatmu?</h2>
+    <small>Pilih layanan atau perangkat, lalu cari modelnya.</small>
+    <div class="tabs" id="tabs"></div>
+    <label for="q" class="sr" style="position:absolute;left:-9999px">Cari model HP</label>
+    <input id="q" type="search" placeholder="Cari model, mis. iPhone 13, iPad, atau MacBook" autocomplete="off">
+    <ul class="res" id="res"></ul>
+    <p class="note">Harga menyesuaikan model dan kondisi HP. Tanyakan lewat <a href="#" data-wa="Halo Vyra Service, saya mau tanya harga servis." style="color:var(--brand);font-weight:700">WhatsApp</a> atau <a href="https://www.instagram.com/vyra_service/" target="_blank" rel="noopener" style="color:var(--brand);font-weight:700">Instagram</a>.</p>
+  </div>
+</div></div>
+
+<div class="stat"><div class="w"><strong>45.983+</strong><span>device sudah kami tangani, dan terus bertambah.</span></div></div>
+
+<div class="trust"><div class="w">
+  <div><strong>Bergaransi</strong>Setiap servis ada garansi</div>
+  <div><strong>Harga disetujui dulu</strong>Tidak ada biaya kejutan</div>
+  <div><strong>Teknisi berpengalaman</strong>Dari layar sampai level mesin</div>
+  <div><strong>Cek bareng</strong>HP dicek bersama saat diambil</div>
+</div></div>
+
+<section id="layanan"><div class="w">
+  <h2>Satu tempat, semua kerusakan.</h2>
+  <h3 class="grp">iPhone</h3>
+  <div class="sv">
+    <a href="#harga"><h3>Ganti LCD iPhone</h3><p>Layar pecah, bergaris, blank, atau touch error.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Ganti baterai iPhone</h3><p>Boros, kembung, atau cepat habis.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Konektor charge iPhone</h3><p>Susah ngecas atau port longgar.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Servis mesin / IC iPhone</h3><p>Mati total, bootloop, sinyal hilang, kena air.</p><span>Tanya harga</span></a>
+  </div>
+  <h3 class="grp">Android</h3>
+  <div class="sv">
+    <a href="#harga"><h3>Ganti LCD Android</h3><p>Samsung, Xiaomi, OPPO, vivo, realme, dan merek lain: layar pecah atau touch error.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Ganti baterai Android</h3><p>Baterai boros, kembung, atau cepat habis.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Konektor charge Android</h3><p>Susah ngecas atau port longgar.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Servis mesin / IC Android</h3><p>Mati total, bootloop, sinyal hilang, kena air.</p><span>Tanya harga</span></a>
+  </div>
+  <h3 class="grp">iPad dan laptop</h3>
+  <div class="sv">
+    <a href="#harga"><h3>Servis iPad</h3><p>Layar pecah, baterai, port charge, atau tidak mau menyala.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Servis MacBook</h3><p>Layar, baterai, keyboard, mati total, kena air, dan kerusakan lainnya.</p><span>Tanya harga</span></a>
+    <a href="#harga"><h3>Servis laptop Windows</h3><p>Lambat, layar blank, overheat, ganti SSD, RAM, atau baterai, hingga servis mesin.</p><span>Tanya harga</span></a>
+  </div>
+  <p style="margin-top:28px;color:var(--mute)">Kami tangani merek ini dan lainnya:</p>
+  <div class="brands"><span>iPhone</span><span>Samsung</span><span>Xiaomi</span><span>OPPO</span><span>vivo</span><span>realme</span><span>Infinix</span><span>POCO</span><span>iPad</span><span>MacBook</span><span>ASUS</span><span>Acer</span><span>Lenovo</span><span>HP</span><span>Dell</span></div>
+</div></section>
+
+<section class="alt" id="cara-kerja"><div class="w">
+  <h2>Cara kerja</h2>
+  <ol class="steps">
+    <li><h3>Konsultasi WhatsApp</h3><p>Ceritakan keluhan HP-mu. Kami bantu estimasi awal.</p></li>
+    <li><h3>Diagnosa</h3><p>Teknisi cek kondisi dan beri estimasi yang kamu setujui dulu.</p></li>
+    <li><h3>Dikerjakan</h3><p>Perbaikan oleh teknisi dengan sparepart berkualitas.</p></li>
+    <li><h3>Ambil</h3><p>HP dicek bareng, dibayar, pulang dengan garansi.</p></li>
+  </ol>
+</div></section>
+
+<section id="ulasan"><div class="w">
+  <h2>Dipercaya pelanggan kami.</h2>
+  <p style="color:var(--mute);max-width:56ch;margin:12px 0 0">Baca pengalaman pelanggan Vyra Service langsung di Google, lengkap dengan rating dan ulasan terbaru.</p>
+  <div class="cta" style="margin-top:22px"><a class="btn" href="https://share.google/gRhcUU7glCJB8Ig6I" target="_blank" rel="noopener noreferrer">Lihat ulasan di Google</a></div>
+</div></section>
+
+<section class="alt" id="lokasi"><div class="w">
+  <h2>Datang langsung? Mampir ke toko kami.</h2>
+  <div class="out">
+    <article><h3>Store 1 · Malang</h3><p>Jl. Mergan Lori Gg 1 No.27, Malang</p><a href="#" data-wa="Halo Vyra Service, saya mau ke Store 1 (Mergan Lori).">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Jl.+Mergan+Lori+Gg+1+No.27+Malang" target="_blank" rel="noopener">Lihat peta</a><a href="https://www.instagram.com/vyra_service/" target="_blank" rel="noopener">Instagram</a></article>
+    <article><h3>Partner · Rans Gadget</h3><p>Jl. Prof. Moch Yamin No 99, Malang</p><a href="#" data-wa="Halo Vyra Service, saya mau servis lewat partner Rans Gadget (Jl. Prof. Moch Yamin).">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Jl.+Prof+Moch+Yamin+No+99+Malang" target="_blank" rel="noopener">Lihat peta</a><a href="https://www.instagram.com/rans_gadget/" target="_blank" rel="noopener">Instagram</a></article>
+  </div>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>Siap beresin HP-mu?</h2>
+  <p>Konsultasi gratis lewat WhatsApp. Kami arahkan ke outlet terdekat.</p>
+  <a class="btn" href="#" data-wa="Halo Vyra Service, saya mau konsultasi servis HP saya.">Konsultasi via WhatsApp</a>
+</div></section>
+</main>
+
+<footer><div class="w"><span style="display:flex;align-items:center;gap:10px"><img id="flogo" alt="" height="26" style="display:block;height:26px;width:auto">© 2026 Vyra Service. Servis HP, iPhone, iPad &amp; laptop.</span><span><a href="https://www.instagram.com/vyra_service/" target="_blank" rel="noopener">Instagram @vyra_service</a> · <a href="tel:081230693137">0812-3069-3137</a></span></div></footer>
+<a class="btn fab" href="#" data-wa="Halo Vyra Service, saya mau konsultasi servis HP saya.">Chat sekarang</a>
+
+<script>
+document.getElementById("flogo").src=document.getElementById("hlogo").src;
+var WA="6281230693137";
+var D={
+ "LCD / Layar":[["Oppo A17",100],["Vivo Y20S",100],["Samsung A54 5G",150],["Redmi Note 10S",250],["Realme C25",325],["iPhone 8",240],["iPhone XR",395],["iPhone 11",395],["iPhone 12",445],["iPhone 13",495],["iPhone 14",950],["iPhone 15 Pro",950]],
+ "Baterai":[["Oppo A17",50],["Redmi Note 10S",65],["Samsung A54 5G",90],["iPhone 8",95],["iPhone XR",110],["iPhone 11",120],["iPhone 12",150],["iPhone 13",180]],
+ "Konektor Charge":[["Oppo A17",75],["Redmi Note 10S",85],["Samsung A54 5G",100],["iPhone 8",120],["iPhone 11",150],["iPhone 12",170],["iPhone 13",190]],
+ "Mesin / IC":[["Oppo A17",140],["Redmi Note 10S",175],["Samsung A54 5G",220],["iPhone 8",300],["iPhone 11",350],["iPhone 12",450],["iPhone 13",550]]
+};
+var IP="iPhone 6s,iPhone 6s Plus,iPhone 7,iPhone 7 Plus,iPhone 8,iPhone 8 Plus,iPhone X,iPhone XR,iPhone XS,iPhone XS Max,iPhone 11,iPhone 11 Pro,iPhone 11 Pro Max,iPhone 12 mini,iPhone 12,iPhone 12 Pro,iPhone 12 Pro Max,iPhone 13 mini,iPhone 13,iPhone 13 Pro,iPhone 13 Pro Max,iPhone 14,iPhone 14 Plus,iPhone 14 Pro,iPhone 14 Pro Max,iPhone 15,iPhone 15 Plus,iPhone 15 Pro,iPhone 15 Pro Max,iPhone 16e,iPhone 16,iPhone 16 Plus,iPhone 16 Pro,iPhone 16 Pro Max,iPhone 17,iPhone Air,iPhone 17 Pro,iPhone 17 Pro Max,iPhone 18 Pro,iPhone 18 Pro Max".split(",");
+Object.keys(D).forEach(function(s){D[s]=D[s].filter(function(m){return m[0].indexOf("iPhone")<0}).concat(IP.map(function(n){return [n,0]}))});
+function G(a){return a.map(function(n){return [n,0,1]})}
+D["iPad"]=G(["iPad 9","iPad 10","iPad 11","iPad mini 5","iPad mini 6","iPad mini 7","iPad Air 4","iPad Air 5","iPad Air M2","iPad Pro 11","iPad Pro 12.9"]);
+D["MacBook"]=G(["MacBook Air M1","MacBook Air M2","MacBook Air M3","MacBook Air M4","MacBook Pro 13 M1","MacBook Pro 13 M2","MacBook Pro 14","MacBook Pro 16","MacBook Intel (semua seri)"]);
+D["Laptop Windows"]=G(["Laptop ASUS","Laptop Acer","Laptop Lenovo","Laptop HP","Laptop Dell","Laptop MSI","Laptop Axioo","Laptop merek lain"]);
+var svc="LCD / Layar",tabs=document.getElementById("tabs"),q=document.getElementById("q"),res=document.getElementById("res");
+function rp(k){return "Rp "+(k*1000).toLocaleString("id-ID")}
+function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
+function draw(){
+ tabs.innerHTML="";
+ Object.keys(D).forEach(function(s){var b=document.createElement("button");b.className="tab";b.textContent=s;b.setAttribute("aria-pressed",s===svc);b.onclick=function(){svc=s;draw()};tabs.appendChild(b)});
+ var t=q.value.trim().toLowerCase(),r=D[svc].filter(function(m){return m[0].toLowerCase().indexOf(t)>-1});
+ res.innerHTML="";
+ if(!r.length){res.innerHTML="<li>Model belum ada di daftar. Tanya langsung ke kami lewat WhatsApp.</li>";return}
+ r.forEach(function(m){var li=document.createElement("li");li.innerHTML="<span>"+m[0]+"</span><a href=\""+wa("Halo Vyra Service, mau "+(m[2]?"servis ":svc+" ")+m[0]+". Berapa harganya?")+"\" target=\"_blank\" rel=\"noopener noreferrer\">Tanya harga</a>";res.appendChild(li)});
+}
+q.addEventListener("input",draw);draw();
+document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.dataset.wa);a.target="_blank";a.rel="noopener noreferrer"});
+</script>
+</body>
+</html>
